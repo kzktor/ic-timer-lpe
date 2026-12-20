@@ -128,3 +128,13 @@ cd apk-gradle && ./gradlew :app:assembleRelease   # AGP 9.4.1 / Kotlin 2.4.20
 - 使用本工具产生的一切后果由使用者自行承担，作者与贡献者不承担任何直接
   或间接责任；
 - 请遵守当地法律法规以及设备厂商的用户协议。
+
+## Star History
+
+<a href="https://www.star-history.com/?repos=kzktor%2Fic-timer-lpe&type=date&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=kzktor/ic-timer-lpe&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=kzktor/ic-timer-lpe&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=kzktor/ic-timer-lpe&type=date&legend=top-left" />
+ </picture>
+</a>
